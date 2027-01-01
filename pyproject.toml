@@ -7,7 +7,7 @@ name = "saintcoinach"
 version = "0.1.0"
 description = "Python port of the SaintCoinach FFXIV data-extraction library (data + CLI export)."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.11"
 license = { text = "WTFPL" }
 # PyYAML parses sheet definitions fetched from EXDSchema (or the bundled
 # offline fallback) at runtime; platformdirs locates the per-OS cache
