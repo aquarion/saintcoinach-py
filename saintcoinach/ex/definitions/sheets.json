@@ -1,5 +1,5 @@
 {
- "_commit": "f3cacf3bb7bcea2e1dcd2ce1204f8be22a6c9922",
+ "_commit": "bcf3aaf54e6d84f1a62656d5d1bb86efe7bc36cb",
  "_source": "https://github.com/xivdev/EXDSchema",
  "sheets": {
   "AOZArrangement": [
@@ -910,17 +910,17 @@
    "Unknown36"
   ],
   "BNpcResist": [
-   "Unknown0[0]",
-   "Unknown0[1]",
-   "Unknown0[2]",
-   "Unknown0[3]",
-   "Unknown0[4]",
-   "Unknown0[5]",
-   "Unknown0[6]",
-   "Unknown0[7]",
-   "Unknown0[8]",
-   "Unknown0[9]",
-   "Unknown0[10]"
+   "ResistsSlow",
+   "ResistsPetrify",
+   "ResistsParalysis",
+   "ResistsInterrupt",
+   "ResistsBlind",
+   "ResistsPoison",
+   "ResistsStun",
+   "ResistsSleep",
+   "ResistsBind",
+   "ResistsHeavy",
+   "ResistsDeath"
   ],
   "BNpcState": [
    "Scale",
@@ -1601,8 +1601,8 @@
    "Unknown0"
   ],
   "CSBonusSeason": [
-   "Item",
-   "Unknown13",
+   "Currency1",
+   "Currency2",
    "Unknown1",
    "Unknown2",
    "Category0",
@@ -5533,7 +5533,7 @@
    "LimitBreak2",
    "LimitBreak3",
    "ClassJobCategory",
-   "Unknown8",
+   "BattleClassWithJobIndex",
    "JobIndex",
    "PvPBaseParamValue",
    "PvPActionSortRow",
@@ -5559,12 +5559,12 @@
    "ComboTreeLayout",
    "Unknown3",
    "Unknown4",
-   "Unknown5",
+   "Category",
    "GroupedCell"
   ],
   "ClassJobActionUICategory": [
-   "Unknown0",
-   "Unknown1"
+   "Name",
+   "Description"
   ],
   "ClassJobCategory": [
    "Name",
@@ -5685,22 +5685,22 @@
    "Unknown2"
   ],
   "ColorFilter": [
-   "Unknown0",
-   "Unknown1",
-   "Unknown2",
-   "Unknown3",
-   "Unknown4",
-   "Unknown5",
-   "Unknown6",
-   "Unknown7",
-   "Unknown8",
-   "Unknown9",
-   "Unknown10",
-   "Unknown11",
-   "Unknown12",
-   "Unknown13",
-   "Unknown14",
-   "Unknown15"
+   "Name",
+   "Hue",
+   "Saturation",
+   "Brightness",
+   "Contrast",
+   "MonochromeStrength",
+   "SepiaStrength",
+   "TintStrength",
+   "TintRed",
+   "TintGreen",
+   "TintBlue",
+   "InvertStrength",
+   "ToneCurveLowThreshold",
+   "ToneCurveHighThreshold",
+   "SortOrder",
+   "UseNonlinearBrightnessContrast"
   ],
   "Colosseum": [
    "Unknown0",
@@ -8465,9 +8465,9 @@
   ],
   "FishParameter": [
    "Text",
-   "Unknown_70_1",
-   "Unknown_70_2",
-   "Unknown_70_3",
+   "IntuitionAppear",
+   "IntuitionFade",
+   "IntuitionCatch",
    "AchievementCredit",
    "Item",
    "GatheringItemLevel",
@@ -8976,18 +8976,18 @@
    "GFATEParams[14].Unknown0",
    "GFATEParams[14].Unknown1",
    "GFATEParams[14].Unknown2",
-   "Unknown0",
-   "Unknown1",
-   "Unknown2",
-   "Unknown3",
-   "Unknown4",
-   "Unknown5",
+   "GFATEParams[15].LGBPopRange",
+   "GFATEParams[15].Icon",
+   "GFATEParams[15].Unknown0",
+   "GFATEParams[15].Unknown1",
+   "GFATEParams[15].Unknown2",
+   "BGM",
    "Unknown6",
    "Unknown7",
    "Unknown8",
    "Unknown9",
    "Type",
-   "Unknown11"
+   "Location"
   ],
   "GFateClimbing": [
    "Text",
@@ -9753,13 +9753,13 @@
    "IsHQ"
   ],
   "GimmickAccessor": [
+   "Param0",
    "Param1",
    "Param2",
+   "Param3",
+   "Param4",
+   "Param5",
    "Type",
-   "Unknown0",
-   "Unknown1",
-   "Unknown2",
-   "Param0",
    "Unknown6",
    "Unknown3",
    "Unknown4",
@@ -13076,7 +13076,7 @@
   "InstanceContentType": [
    "StartLogMessage",
    "LookupIndex",
-   "Unknown2",
+   "IsCompletable",
    "Unknown3",
    "Unknown4",
    "Unknown5",
@@ -13591,10 +13591,10 @@
    "Type"
   ],
   "LinkRace": [
-   "Unknown0",
-   "Unknown1",
-   "Unknown2",
-   "Unknown3"
+   "LinkWith[0]",
+   "LinkWith[1]",
+   "LinkWith[2]",
+   "LinkWith[3]"
   ],
   "LiveMinigames": [
    "Unknown0",
@@ -14458,7 +14458,7 @@
    "Icon",
    "Category",
    "MainCommandCategory",
-   "Unknown0",
+   "McAggreIndex",
    "SortID"
   ],
   "MainCommandCategory": [
@@ -14894,7 +14894,7 @@
    "ExpReward",
    "GilReward",
    "CurrencyReward",
-   "Expansion"
+   "CurrencyType"
   ],
   "MobHuntRewardCap": [
    "ExpCap"
@@ -15764,7 +15764,7 @@
    "AllowedPetMirage[3]",
    "AllowedPetMirage[4]",
    "AllowedPetMirage[5]",
-   "Unknown18",
+   "XBMPet",
    "Unknown14",
    "AutoDespawn",
    "NonCombatSummon",
@@ -16090,7 +16090,7 @@
   "PvPBaseParamValue": [
    "Unknown0",
    "Unknown1",
-   "Unknown2"
+   "ActionSpeedPercentModifier"
   ],
   "PvPInitialSelectActionTrait": [
    "Unknown0",
@@ -19479,10 +19479,10 @@
    "Type"
   ],
   "SE": [
-   "Unknown0"
+   "File"
   ],
   "SEBattle": [
-   "Unknown0"
+   "File"
   ],
   "SatisfactionArbitration": [
    "Quest",
@@ -20356,7 +20356,7 @@
    "Description",
    "Item",
    "GatheringItemLevel",
-   "Unknown2",
+   "Expansion",
    "SpearfishingNotebook",
    "GatheringSubCategory",
    "FishingRecordType",
@@ -24608,7 +24608,7 @@
    "EnableOrnaments",
    "EnableRevive",
    "EnableRecommendedDuties",
-   "Unknown20",
+   "LogNewLocationDiscovered",
    "DisableMapDiscovery",
    "DisableFieldMarkers",
    "Unknown23",
@@ -24626,10 +24626,10 @@
    "Unknown35",
    "EnablePerform",
    "CanApplyGlamourPlatesAnywhere",
-   "Unknown38",
+   "EnableAfkTimer",
    "EnableFieldMarkerPresets",
    "IgnoreCombatFlagForMarkers",
-   "Unknown41",
+   "EnableBlacklistedChatMessages",
    "Unknown42"
   ],
   "TerritoryType": [
@@ -24663,11 +24663,11 @@
    "IndividualWeather",
    "AchievementIndex",
    "Unknown6",
-   "Unknown7",
+   "FestivalOverridesWeather",
    "PCSearch",
    "Stealth",
    "Mount",
-   "Unknown8",
+   "IsLargePvpZone",
    "IsPvpZone",
    "Unknown9",
    "IsInUse",
@@ -26512,11 +26512,11 @@
    "InternalName",
    "Name",
    "DataCenter",
-   "Unknown0",
+   "LogicalDataCenter",
    "UserType",
    "Unknown1",
    "Region",
-   "Unknown2",
+   "IsContent",
    "IsPublic"
   ],
   "WorldDCGroupType": [
@@ -26540,16 +26540,16 @@
   ],
   "XBMBattleDetail": [
    "Name",
-   "Unknown1",
-   "Unknown2",
-   "Unknown3",
+   "Icon",
+   "Action1",
+   "Action2",
    "Resist",
-   "Unknown5",
-   "Unknown6",
-   "Unknown7",
-   "Unknown8",
-   "Unknown9",
-   "Element"
+   "Strength",
+   "Intelligence",
+   "PhysResistance",
+   "MagResistance",
+   "Constitution",
+   "Weakness"
   ],
   "XBMBattleDetailAction": [
    "Action",
@@ -26594,7 +26594,7 @@
    "ContentFinderCondition",
    "TeamSize",
    "RecommendedRank",
-   "SynkRank"
+   "SyncRank"
   ],
   "XBMContentBattle": [
    "BattleDetail"
@@ -26622,7 +26622,7 @@
    "Name"
   ],
   "XBMEntrance": [
-   "Unknown0",
+   "UnlockRequirement",
    "Unknown1",
    "Unknown2"
   ],
@@ -26662,17 +26662,17 @@
    "Unknown12[2]",
    "Unknown12[3]",
    "Unknown12[4]",
-   "InflictsStatus[0]",
-   "InflictsStatus[1]",
-   "InflictsStatus[2]",
-   "InflictsStatus[3]",
-   "InflictsStatus[4]",
-   "InflictsStatus[5]",
-   "InflictsStatus[6]",
-   "InflictsStatus[7]",
-   "InflictsStatus[8]",
-   "InflictsStatus[9]",
-   "InflictsStatus[10]"
+   "InflictsSlow",
+   "InflictsPetrify",
+   "InflictsParalysis",
+   "InflictsInterrupt",
+   "InflictsBlind",
+   "InflictsPoison",
+   "InflictsStun",
+   "InflictsSleep",
+   "InflictsBind",
+   "InflictsHeavy",
+   "InflictsDeath"
   ],
   "XBMPetParamGrow": [
    "Strength",
